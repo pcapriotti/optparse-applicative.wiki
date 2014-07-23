@@ -1,5 +1,3 @@
-## Arrow interface
-
 It is also possible to use the [Arrow syntax][arrows] to combine basic parsers.
 
 This can be particularly useful when the structure holding parse results is
@@ -31,3 +29,5 @@ arrow syntax for defining parsers.
 Note that the `Arrow` interface is provided only for convenience. The API based
 on `Applicative` is just as expressive, although it might be cumbersome to use
 in certain cases.
+
+ [arrows]: http://www.haskell.org/arrows/syntax.html

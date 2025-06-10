@@ -1,9 +1,9 @@
 ## Introduction
 
-`optparse-applicative` has built-in support for bash completion of command line
-options and arguments. Any parser, when run using `execParser` (and similar
-functions), is automatically extended with a few (hidden) options for bash
-completion:
+`optparse-applicative` has built-in support for bash, zsh, and fish completions
+for command line options and arguments. Any parser, when run using `execParser`
+(and similar functions), is automatically extended with a few (hidden) options
+for shell completion:
 
  - `--bash-completion-script`: this takes the full path of the program as
    argument, and prints a bash script, which, when sourced into a bash session,
@@ -18,6 +18,9 @@ completion:
    Normally, the output of `--bash-completion-script` should be shipped with
    the program and copied to the appropriate directory (usually
    `/etc/bash_completion.d/`) during installation.
+
+   Alternatives for fish and zsh shells exist (just replace "bash") in the
+   above option.
 
  - `--bash-completion-index`, `--bash-completion-word`: internal options used
    by the completion script to obtain a list of possible completions for a
